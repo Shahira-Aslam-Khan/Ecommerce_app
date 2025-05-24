@@ -1,0 +1,170 @@
+--> Selenium ide - Uses Webdriver, selenium, selenese
+--> Web Driver - API, Java, .Net, etc is used to write the code
+
+-->Selenium ide - provides record and play option, the code can be exported as desired language
+-->Concurrent Development -
+           run test against each branch and test nothing is broken
+--> End User
+--> Interpreted
+
+-->Add the Selenium IDE extension from www.selenium.dev
+--> it is called IDE, because it record what you are doing all steps and generate selenese basically the script of things done while recording and then we can play our script to get automated results.
+--> Select Selenium ide extension
+-->Select Record a new test
+--> give project name
+--> give base url
+-->Selenium ide opens the url and perform some actions in the webpage
+-->stop the recording and give a test name
+-->you can view the commands on the project page
+-->select the test and select run all tests
+-->Change the speed of execution by moving the test execution from fast to slow.
+-->commands shown in the project page is called selenese- it has a command, target and value
+
+--> selenese commands - open- target - / - 
+                      - set window size - 1086x1077
+                      - click - css=nav-item:nth-c                                 hild(1)
+                      - click - linkText=About
+--> we can add more commands by selecting the next line and enter the command target and value in the text boxes provided below
+
+--> Assert- check to make sure something is true
+          - to if we are in the required page or so
+          - if it fails it won't continue
+          - use 'assert' key word with the command to make a assert in the test
+--> Verify- actually checks some steps
+          - if it fails also it will keep moving after recording the failure
+          - use 'verify' keyword with the command to make a verify in the test
+
+
+
+
+--> WebDriver:
+         What is webdriver?
+             is a API used to programatically control the web browser through a test
+             - can use different browser like chrome, firefox and IE
+             - create a maven project   
+
+--> Finding Element
+       - by className - using the class name provided in the script 
+       - by id - using the id name provided in the script
+       - by name- using the name tag provided in the script
+       - by tagName- using the tag name in the script
+       - by cssSelector- create a css selector and use it
+       - by linkText, partialLinkText and xpath
+
+--> Web element methods
+        - clear()
+        - click()
+        - findElement()
+        - findElements()
+        - getAttribute()
+        - getCssValue()
+        - sendKeys()
+        - isDisplayed()
+        - isEnabled(), etc
+
+--> selecting a radio button
+        - type = "radio"
+        - value = "some value"
+        - name = "some name"
+        - we can use this way to clearly identify the required radio button to be clicked
+
+*List<WebElement> radioButtons =        driver.findElements(By.name("color"));
+*radioButtons.get(1).click();
+(//2nd radio button is selected)
+
+*for(WebElement radio : radioButtons){
+   if(radio.isSelected()){
+         System.out.println(radio.getAttribute("value"));
+    }
+}
+(// to check if a radio button is selected and get its value)
+
+
+
+--> Checkboxes
+         - type = "checkbox"
+         - id = "some name"
+         - value = "some value"
+         - same as any other finding anyother web element with a click() to select it and using a click() again would uncheck it
+
+--> Select items
+         - refer notes :^}
+         - WebElement sel = driver.findElement(By.id("select1"));
+Select select = new Select();
+select.selectByVisibleText("Maybe");
+
+--> Getting element from table
+         - using xpath makes it less complex
+         - xpath can be absolute or relative
+
+--> wait function
+         - used to make the automation wait over a particular period of time for desired purposes
+         - it can be implicit but having to make the test wait over a period of time is time consuming hence we opt for Explicit wait
+         - WebDriverWait wait = new WebDriverWait(driver, Duration.ofSeconds(10));
+           wait.until(ExpectedCondition.preseceOfElementLocated(some condition));
+
+--> Selenium server
+         - used to remote execute our tests
+
+--> Selenium server grid mode
+         - similar to selenium server, but has built in functionality and it takes a tests and runs it in more than one machine
+
+--> working with selenium server
+code:
+ChromeOptions chromeOptions = new ChromeOPtions();
+WebDriver driver = new RemoteWebDriver(new URL("http://localhost:4444/wd/hub"),chromeOptions);
+
+// the url is default
+
+//then the usaual code to find elements...
+
+--> Grid Configuration
+         - setting up a grid - java - jar selenium-server-standalone-'version'.jar-role hub
+         - without the last role command the cmd line is used for setting up the jar file of selenium server
+         - navigate to the url provided by the cmd prompt
+         - it pulls up selenium server console, but has no configuration
+
+--> To get the server running
+         - node setup
+         - java - jar selenium-server-standalone-'version'.jar-role node -hub http://10.0..../grid-id/register (shows in the cmd promt copy paste)
+         - set up a second node
+         - java - jar selenium-server-standalone-'version'.jar-role node -hub http://10.0..../grid-id/register (shows in the cmd promt copy paste)/ -port 5556
+
+--> Parallel processing
+         - we spin of threads and run those threads, htey head to the same server and the hub process them in parallel but we have to initiate it
+
+-->Building a framework
+         - Why not just record using selenium ide?
+                 * because the test becomes brittle, test depends on the web application, if web app change then the test becomes useless, it won't be stable, might need to change with every small change in the web application
+                 * but in automation tests create frame work, the changes just needs to be updated in the frame work and it would be  back working
+                 * Recording is slow over time, frame work is much faster compared to it
+
+--> Page Object Model
+           - mapping the model of test framework to the model of the pages
+           - creates a page object file with methods for a functionalities and uses it direct it the required functions
+
+CODE:
+
+
+package
+
+
+public class UnitTest{
+
+    @Test
+    public void canGoToHomepage(){
+       Pages.homePage().goTo();
+       Assertion.assertTrue(Pages.homePage().isAt());
+     
+
+....See the screen shots later.....
+
+
+
+
+          
+
+
+
+
+

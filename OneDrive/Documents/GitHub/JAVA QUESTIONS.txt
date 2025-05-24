@@ -1,0 +1,147 @@
+JAVA QUESTIONS 
+
+1. OOPS concepts 
+
+2.Difference between abstraction and encapsulation. 
+
+3. Real time implementation of abstraction and encapsulation 
+
+4. Method overloading and overriding differences 
+
+5.Program on reverse string 
+
+6. Program on occurrence of a particular character in a given string 
+
+7. Why we use finally 
+
+8. Why we declare final for variable and method 
+
+9.Implicit and explicit wait 
+
+10. How we implement cucumber framework 
+
+11. Main difference between array and array list 
+
+12. Difference between set and list 
+
+13. How try catch finally is implemented 
+
+14.What is the purpose of thread.sleep 
+
+15. Any challenges in previous projects 
+
+16. Why interface? 
+
+17. Where we use abstract methods. 
+
+18.List<Integer> list1 = Arrays.asList(3, 4, 6, 12, 20, 25); 
+
+   Program :what is the second largest number for above LIst using filter function 
+
+19.What is exception 
+
+20.What are the exceptions occur 
+
+21.What is try-catch 
+
+22.Difference between String and String buffer 
+
+23.What is hashmap and hash list .How it performs 
+
+24.What are collections and types of collections 
+
+25.Write a program to add two numbers which equals to 7 from the below array 
+
+   arr={1,2,3,4,5,6,2} n=7 
+
+26.Any idea in API  
+
+27.What is interface 
+
+28.Differece between List and set  
+
+29.What is Runtime polymorphism 
+
+30.What is wrapper class 
+
+31.Access specifiers 
+
+32.What is constructor and class constructor  
+
+33.What is Abstract and abstract class and abstract method  
+
+34.Write a program for overloading and overriding  
+
+35.What is the difference between this and super. Where they are used. 
+
+36.How to call methods, variables from Parent Class. 
+
+37.Why multiple inheritance is not in java 
+
+38.How to call methods, variables from Parent Class. 
+
+39.Do you have any idea of JUnit, API, Rest API. 
+
+40.What is the difference between this and super. Where they are used. 
+
+41.What is difference between String and String builder. 
+
+42.Explain this scenario  
+
+String s1= "abc"; 
+
+String s2= "abc"; 
+
+String s3= new String("abc"); 
+
+ 
+
+s1==s2? 
+
+s2==s3? 
+
+s1.equals(s3)? 
+
+43.Difference between == and .equals() 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+Testing Questions 
+
+1.Adhoc testing 
+
+2.exploratary testing 
+
+3.UAT testing 
+
+4.SIT testing 
+
+5.calculator scenario 
+
+6.Boundary value analysis 
+
+7.Defect Life cycle 
+
+8.How to write Test Cases 
+
+9.Difference between Smoke and sanity testing  
+
+10.What is Regression Testing  
+
+11.What is functional and non-functional testing 
+
+12.What is Boundary value analysis & Equivalence partitioning 
+
+ 
+
+     
+
+ 

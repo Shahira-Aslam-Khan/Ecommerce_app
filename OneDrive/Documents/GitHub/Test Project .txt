@@ -1,0 +1,49 @@
+Test Project :
+* Free platform
+* offers great intergration with git and jenkins
+* community powered
+* designed for agile framework
+
+Micro Focus UFT:
+* helps with functional testing for web, mobile and api
+* end to end testing
+* Authourised partners
+* rich library
+* works with wide range of tech
+
+RFT Rational Functional Tester (IBM)
+* automation testing in functional and regression areas and GUI area
+* StoryBoard Testing
+* Accommodates frequent UI changes
+
+Selenium:
+* integrates IDE,webdriver and grid
+* open frame work
+* specialized in automating browsers
+* open source initiative
+
+ACCELQ:
+* codeless tool
+* tie up with sales force testing  
+
+testCraft:
+* to create test visually- codeless
+* for web applications
+
+Subject 7:
+* codeless tool
+* wide cloud offering
+
+LamdaTest
+* cloud based selenium test using grid for automation
+* cross browser testing tool
+* selenium based tool
+
+Cucumber:
+* follows BDD
+* Cucumber school initiative
+
+Appium:
+* open source
+* mobile testing
+* testing without sdk or recompiling the app
