@@ -1,0 +1,18 @@
+body{
+            background-image: url('aloe_background_2.jpg'); /* Path to your image */
+            background-size: cover;                 /* Cover entire screen */
+            background-repeat: no-repeat;
+            background-position: center;
+            color: white;                           /* Font color */
+            font-size: 18px;                         /* Font size */
+            text-align: center;                      /* Font alignment */
+            font-family: Arial, sans-serif;
+    }
+table{
+            margin:0 auto;
+            width: 500px;
+            background: rgba(0, 0, 0, 0.48);
+            padding: 80px;
+     }
+    
+

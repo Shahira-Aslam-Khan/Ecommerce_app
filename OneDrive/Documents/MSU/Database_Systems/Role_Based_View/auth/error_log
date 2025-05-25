@@ -1,0 +1,8 @@
+[19-Apr-2025 19:31:23 UTC] PHP Fatal error:  Uncaught Error: Call to a member function bind_param() on bool in /home/aslamks1/public_html/demo_assignment5.3/auth/Login.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/aslamks1/public_html/demo_assignment5.3/auth/Login.php on line 10
+[19-Apr-2025 19:37:46 UTC] PHP Fatal error:  Uncaught Error: Call to a member function bind_param() on bool in /home/aslamks1/public_html/demo_assignment5.3/auth/Login.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/aslamks1/public_html/demo_assignment5.3/auth/Login.php on line 10

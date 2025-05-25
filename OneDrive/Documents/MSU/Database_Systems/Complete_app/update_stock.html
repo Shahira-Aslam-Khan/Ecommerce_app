@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Update Product Stock - GreenGlow Inventory</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <h1>Update Product Stock</h1>
+  <form action="update_stock.php" method="POST">
+    <label for="product_id">Product ID:</label><br>
+    <input type="number" id="product_id" name="product_id" required><br><br>
+
+    <label for="new_stock_level">New Stock Level:</label><br>
+    <input type="number" id="new_stock_level" name="new_stock_level" required><br><br>
+
+    <label for="action">Action:</label><br>
+    <select id="action" name="action" required>
+      <option value="add">Add to Stock</option>
+      <option value="modify">Modify Stock</option>
+    </select><br><br>
+
+    <input type="submit" value="Update Stock">
+  </form>
+</body>
+</html>

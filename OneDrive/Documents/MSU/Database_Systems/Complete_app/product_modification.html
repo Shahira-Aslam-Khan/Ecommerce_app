@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Modify Products - GreenGlow Inventory</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <h1>Modify Inventory</h1>
+
+  <!-- Add New Product Form -->
+  <h2>Add New Product</h2>
+  <form action="product_modification.php" method="POST">
+    <input type="hidden" name="action" value="add">
+
+    <label for="product_name">Product Name:</label><br>
+    <input type="text" id="product_name" name="product_name" required><br><br>
+
+    <label for="product_description">Product Description:</label><br>
+    <textarea id="product_description" name="product_description" rows="4" cols="50" required></textarea><br><br>
+
+    <label for="price">Price ($):</label><br>
+    <input type="number" id="price" name="price" step="0.01" required><br><br>
+
+    <label for="category_id">Category:</label><br>
+    <select id="category_id" name="category_id" required>
+      <option value="1">Skincare & Beauty</option>
+      <option value="2">Hair Care</option>
+      <option value="3">Health & Wellness</option>
+      <option value="4">Personal Care</option>
+      <option value="5">Home & Aromatherapy</option>
+      <option value="6">Specialty Items</option>
+    </select><br><br>
+
+    <label for="stock_level">Initial Stock Level:</label><br>
+    <input type="number" id="stock_level" name="stock_level" required><br><br>
+
+    <label for="image_url">Image URL:</label><br>
+    <input type="text" id="image_url" name="image_url" required><br><br>
+
+    <input type="submit" value="Add Product">
+  </form>
+
+  <hr>
+
+  <!-- Remove Product Form -->
+  <h2>Remove Existing Product</h2>
+  <form action="product_modification.php" method="POST">
+    <input type="hidden" name="action" value="remove">
+
+    <label for="remove_product_id">Product ID to Remove:</label><br>
+    <input type="number" id="remove_product_id" name="product_id" required><br><br>
+
+    <input type="submit" value="Remove Product">
+  </form>
+
+</body>
+</html>

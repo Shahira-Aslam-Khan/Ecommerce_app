@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Employee Management</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Employee Management</h1>
+        <div class="management-container">
+            <!-- Left Side: Add Employee -->
+            <div class="management-left">
+                <h2>Add Employee</h2>
+                <form action="employee_management.php" method="POST">
+                    <label for="first_name">First Name:</label>
+                    <input type="text" name="first_name" required>
+                    
+                    <label for="last_name">Last Name:</label>
+                    <input type="text" name="last_name" required>
+                    
+                    <label for="email">Email:</label>
+                    <input type="email" name="email" required>
+                    
+                    <label for="password">Password:</label>
+                    <input type="password" name="password" required>
+                    
+                    <label for="position">Position:</label>
+                    <select name="position">
+                        <option value="employee">Employee</option>
+                        <option value="business_manager">Business Manager</option>
+                    </select>
+                    
+                    <button type="submit" name="submit">Add Employee</button>
+                </form>
+            </div>
+
+            <!-- Right Side: Remove Employee -->
+            <div class="management-right">
+                <h2>Remove Employee</h2>
+                <form action="employee_management.php" method="POST">
+                    <label for="user_id">User ID:</label>
+                    <input type="number" name="user_id" required>
+                    
+                    <button type="submit" name="remove">Remove Employee</button>
+                </form>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

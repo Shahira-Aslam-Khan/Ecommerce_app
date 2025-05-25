@@ -1,0 +1,141 @@
+/* General Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Body Style */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 20px;
+    background: #f9f9f9;
+}
+
+/* Header and Footer Styling */
+header, footer {
+    background-color: #81c784;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+/* Title Styling */
+h1 {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+/* Form Styling */
+form {
+    position: relative;
+    font-size: 18px;
+    margin: 20px 0;
+    text-align: center;
+}
+
+form select, form input {
+    padding: 8px;
+    margin-top: 5px;
+}
+
+form button {
+    padding: 8px 20px;
+    margin-top: 10px;
+    border: none;
+    background-color: #81c784;
+    color: white;
+    cursor: pointer;
+    font-size: 16px;
+    border-radius: 4px;
+}
+
+form button:hover {
+    background-color: #66bb6a;
+}
+
+/* Help Button Styling */
+.img1_position {
+    position: absolute;
+    top: 10px;
+    right: 20px;
+    width: 50px;
+}
+
+/* Clear Filter Link */
+.clear_filter {
+    display: inline-block;
+    margin-top: 10px;
+    color: #007bff;
+    text-decoration: none;
+}
+
+.clear_filter:hover {
+    text-decoration: underline;
+}
+
+/* Product Grid Layout */
+.gallery {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 20px;
+    justify-content: center;
+}
+
+/* Individual Product Item */
+.product {
+    background: white;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    transition: transform 0.2s ease;
+    padding: 10px;
+    text-align: center;
+}
+
+.product:hover {
+    transform: translateY(-5px);
+}
+
+/* Product Image */
+.product img {
+    width: 100%;
+    height: auto;
+    object-fit: contain;
+    max-height: 250px;
+    margin-bottom: 15px;
+}
+
+/* Product Info (Title and Price) */
+.product-info h2 {
+    font-size: 18px;
+    margin: 10px 0 5px;
+}
+
+.product-info p {
+    color: #555;
+    font-size: 14px;
+}
+
+/* Responsive Design for Mobile Screens */
+@media (max-width: 768px) {
+    .gallery {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    form {
+        position: relative;
+        margin: 0;
+    }
+
+    form select {
+        width: 100%;
+    }
+
+    form button {
+        width: 100%;
+        margin-top: 15px;
+    }
+}

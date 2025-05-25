@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Search Products - GreenGlow Inventory</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <h1>Search Products</h1>
+  <form action="search_product.php" method="POST">
+    <label for="searchtype">Search by:</label><br>
+    <select name="searchtype" required>
+      <option value="pname">Product Name</option>
+      <option value="product_description">Description</option>
+      <option value="product_id">Product ID</option>
+    </select><br><br>
+
+    <label for="searchterm">Search Term:</label><br>
+    <input type="text" name="searchterm" required><br><br>
+
+    <input type="submit" value="Search">
+  </form>
+</body>
+</html>

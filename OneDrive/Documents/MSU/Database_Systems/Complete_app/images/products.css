@@ -1,0 +1,129 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 20px;
+  background: #f9f9f9;
+}
+
+header, footer {
+  background-color: #81c784;
+  color: white;
+  text-align: center;
+  padding: 20px;
+}
+
+h1 {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+form {
+  position: absolute;
+  top: 60px;
+  left: 115px;
+  font-size: 25px;
+}
+
+form select {
+  position: absolute;
+  top: 0px;
+  left: 900px;
+  font-size: 20px;
+}
+
+form button {
+  position: absolute;
+  top: 0px;
+  left: 180px;
+  width: 120px;
+}
+
+.img1_position {
+  position: absolute;
+  top: 0px;
+  left: 1200px;
+  width: 50px;
+}
+
+.filter-form {
+  margin-bottom: 30px;
+  text-align: center;
+}
+
+.filter-form input,
+.filter-form select {
+  padding: 8px;
+  margin-top: 5px;
+}
+
+.clear_filter {
+  display: inline-block;
+  margin-top: 10px;
+  margin-left: 10px;
+}
+
+.gallery {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 20px;
+  justify-content: center;
+}
+
+.product {
+  background: white;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+  transition: transform 0.2s ease;
+  padding: 10px;
+  text-align: center;
+}
+
+.product:hover {
+  transform: translateY(-5px);
+}
+
+.product img {
+  width: 100%;
+  max-height: 250px;
+  object-fit: contain;
+}
+
+.product-info h2 {
+  font-size: 18px;
+  margin: 10px 0 5px;
+}
+
+.product-info p {
+  color: #555;
+  font-size: 14px;
+}
+
+.product-container {
+  max-width: 600px;
+  margin: 40px auto;
+  text-align: center;
+}
+
+.product-container img {
+  max-height: 700px;
+  max-width: 300px;
+  object-fit: contain;
+  display: block;
+  margin: 0 auto 20px;
+}
+
+.quantity-controls {
+  margin-top: 20px;
+}
+
+.quantity-controls button {
+  padding: 5px 10px;
+  font-size: 16px;
+}
+
+.quantity-controls input {
+  width: 40px;
+  text-align: center;
+}

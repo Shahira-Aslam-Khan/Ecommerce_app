@@ -1,0 +1,61 @@
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: url('img/aloe-new/aloe_blog.png') no-repeat center center/cover;
+    min-height: 100vh;
+}
+
+.navbar {
+    background-color: #4CAF50;
+    padding: 15px 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    color: white;
+}
+
+.navbar a {
+    color: white;
+    margin: 0 10px;
+    text-decoration: none;
+}
+
+.main-content {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-top: 50px;
+}
+
+.info-box {
+    background-color: white;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.2);
+    max-width: 800px;
+    width: 90%;
+    text-align: left;
+}
+
+.info-box h2 {
+    text-align: center;
+}
+
+.reviews-box {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    width: 250px;
+    background-color: #fff8dc;
+    border: 2px solid #ffcc00;
+    border-radius: 10px;
+    padding: 20px;
+    box-shadow: 0px 2px 10px rgba(0,0,0,0.3);
+}
+
+.reviews-box h3 {
+    margin-top: 0;
+    font-size: 16px;
+    color: #2c7a2c;
+}
